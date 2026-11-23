@@ -48,8 +48,8 @@ export default function Navbar() {
     }
 
     const navLinks = [
-        { label: 'La Carte', path: '/#menu' },
-        { label: 'Notre Concept', path: '/#concept' },
+        { label: 'La Carte', path: '/carte' },
+        { label: 'Sur Instagram', path: '/#instagram' },
         { label: 'En Images', path: '/#galerie' },
         { label: 'Gourmandise', path: '/#gourmandise' },
         { label: 'Où nous trouver ?', path: '/#locations' },

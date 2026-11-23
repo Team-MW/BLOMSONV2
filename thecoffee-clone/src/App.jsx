@@ -9,6 +9,7 @@ import Franchise from './pages/Franchise'
 import AboutUs from './pages/AboutUs'
 import LegalMentions from './pages/LegalMentions'
 import FAQ from './pages/FAQ'
+import Carte from './pages/Carte'
 import './App.css'
 
 function App() {
@@ -28,6 +29,7 @@ function App() {
           <Route path="/aboutus" element={<AboutUs />} />
           <Route path="/mentions-legales" element={<LegalMentions />} />
           <Route path="/faq" element={<FAQ />} />
+          <Route path="/carte" element={<Carte />} />
         </Routes>
         <Footer />
       </Router>
