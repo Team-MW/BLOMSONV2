@@ -157,7 +157,6 @@ export default function Carte() {
                     <footer className="mc-foot">
                         <p>Service en continu · prix nets TTC en euros · service compris</p>
                         <p>Liste des allergènes disponible sur demande</p>
-                        <a href="/carte-blossom.jpeg" download="Carte-Blossom-Coffee.jpeg" className="mc-foot__pdf">Télécharger la carte</a>
                     </footer>
                 </div>
             </main>

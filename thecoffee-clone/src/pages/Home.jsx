@@ -86,31 +86,16 @@ export default function Home() {
                         </p>
 
                         <div className="carte-actions">
-                            <a
-                                href="/carte-blossom.jpeg"
-                                download="Carte-Blossom-Coffee.jpeg"
-                                className="btn-carte-download"
-                                title="Télécharger la carte au format PDF"
-                            >
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-                                    <polyline points="7 10 12 15 17 10" />
-                                    <line x1="12" y1="15" x2="12" y2="3" />
-                                </svg>
-                                <span>Télécharger la Carte</span>
-                                <span className="btn-carte-pill">HD</span>
-                            </a>
-
                             <Link
                                 to="/carte"
-                                className="btn-carte-view"
-                                title="Ouvrir le menu en plein écran"
+                                className="btn-carte-download"
+                                title="Voir la carte du café"
                             >
                                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
-                                    <circle cx="12" cy="12" r="3" />
+                                    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5v14z" />
+                                    <path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5" />
                                 </svg>
-                                <span>Voir la carte</span>
+                                <span>Voir la Carte</span>
                             </Link>
                         </div>
                     </div>
@@ -141,20 +126,10 @@ export default function Home() {
                                 <div className="carte-display-card__dots">
                                     <span></span><span></span><span></span>
                                 </div>
-                                <span className="carte-display-card__filename">Carte-Blossom-Coffee</span>
-                                <a
-                                    href="/carte-blossom.jpeg"
-                                    download="Carte-Blossom-Coffee.jpeg"
-                                    className="carte-display-card__quick-dl"
-                                    title="Télécharger directement la carte PDF"
-                                >
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-                                        <polyline points="7 10 12 15 17 10" />
-                                        <line x1="12" y1="15" x2="12" y2="3" />
-                                    </svg>
-                                    <span>Télécharger</span>
-                                </a>
+                                <span className="carte-display-card__filename">blossomandbrunch.com/carte</span>
+                                <Link to="/carte" className="carte-display-card__quick-dl" title="Voir la carte">
+                                    <span>Voir la carte →</span>
+                                </Link>
                             </div>
 
                             <Link
