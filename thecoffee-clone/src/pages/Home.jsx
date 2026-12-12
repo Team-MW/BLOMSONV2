@@ -86,8 +86,10 @@ export default function Home() {
                         </p>
 
                         <div className="carte-actions">
-                            <Link
-                                to="/carte"
+                            <a
+                                href="/carte.pdf"
+                                target="_blank"
+                                rel="noopener noreferrer"
                                 className="btn-carte-download"
                                 title="Voir la carte du café"
                             >
@@ -96,7 +98,7 @@ export default function Home() {
                                     <path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5" />
                                 </svg>
                                 <span>Voir la Carte</span>
-                            </Link>
+                            </a>
                         </div>
                     </div>
 
@@ -126,14 +128,16 @@ export default function Home() {
                                 <div className="carte-display-card__dots">
                                     <span></span><span></span><span></span>
                                 </div>
-                                <span className="carte-display-card__filename">blossomandbrunch.com/carte</span>
-                                <Link to="/carte" className="carte-display-card__quick-dl" title="Voir la carte">
+                                <span className="carte-display-card__filename">Carte-Blossom.pdf</span>
+                                <a href="/carte.pdf" target="_blank" rel="noopener noreferrer" className="carte-display-card__quick-dl" title="Voir la carte">
                                     <span>Voir la carte →</span>
-                                </Link>
+                                </a>
                             </div>
 
-                            <Link
-                                to="/carte"
+                            <a
+                                href="/carte.pdf"
+                                target="_blank"
+                                rel="noopener noreferrer"
                                 className="carte-display-card__link"
                                 title="Cliquer pour afficher la carte en taille réelle"
                             >
@@ -146,13 +150,13 @@ export default function Home() {
                                         <span>Voir la carte</span>
                                     </div>
                                 </div>
-                            </Link>
+                            </a>
 
                             <div className="carte-display-card__bottom-bar">
                                 <p>Disponible au café • 11 Rue des Trois Renards, 31000 Toulouse</p>
-                                <Link to="/carte" className="carte-bottom-download-link">
+                                <a href="/carte.pdf" target="_blank" rel="noopener noreferrer" className="carte-bottom-download-link">
                                     Voir la carte complète →
-                                </Link>
+                                </a>
                             </div>
                         </div>
                     </div>

@@ -1,7 +1,7 @@
 {
   "redirects": [
-    { "source": "/carte.pdf", "destination": "/carte", "permanent": false },
-    { "source": "/menu", "destination": "/carte", "permanent": false }
+    { "source": "/carte", "destination": "/carte.pdf", "permanent": false },
+    { "source": "/menu", "destination": "/carte.pdf", "permanent": false }
   ],
   "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
 }

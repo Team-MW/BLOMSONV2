@@ -30,6 +30,11 @@ export default function Navbar() {
 
     const handleNavClick = (e, path) => {
         setMenuOpen(false)
+        if (path.endsWith('.pdf')) {
+            e.preventDefault()
+            window.open(path, '_blank', 'noopener')
+            return
+        }
         if (path.startsWith('/#')) {
             const targetId = path.substring(2)
             if (location.pathname === '/') {
@@ -48,7 +53,7 @@ export default function Navbar() {
     }
 
     const navLinks = [
-        { label: 'La Carte', path: '/carte' },
+        { label: 'La Carte', path: '/carte.pdf' },
         { label: 'Sur Instagram', path: '/#instagram' },
         { label: 'En Images', path: '/#galerie' },
         { label: 'Gourmandise', path: '/#gourmandise' },
