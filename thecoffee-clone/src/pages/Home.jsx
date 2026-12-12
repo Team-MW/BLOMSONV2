@@ -4,7 +4,6 @@ import { Helmet } from 'react-helmet-async'
 import './Home.css'
 import PhotoGallery from '../components/PhotoGallery'
 import InstagramReels from '../components/InstagramReels'
-import imageCarte from '../assets/carte_blossom_officielle.png'
 import cafeEngagementImg from '../assets/cafe_engagement.jpeg'
 
 // Slide indicators component
@@ -88,8 +87,8 @@ export default function Home() {
 
                         <div className="carte-actions">
                             <a
-                                href="/carte.pdf"
-                                download="Carte-Blossom-Coffee.pdf"
+                                href="/carte-blossom.jpeg"
+                                download="Carte-Blossom-Coffee.jpeg"
                                 className="btn-carte-download"
                                 title="Télécharger la carte au format PDF"
                             >
@@ -98,14 +97,12 @@ export default function Home() {
                                     <polyline points="7 10 12 15 17 10" />
                                     <line x1="12" y1="15" x2="12" y2="3" />
                                 </svg>
-                                <span>Télécharger la Carte (PDF)</span>
-                                <span className="btn-carte-pill">PDF • HD</span>
+                                <span>Télécharger la Carte</span>
+                                <span className="btn-carte-pill">HD</span>
                             </a>
 
-                            <a
-                                href="/carte.pdf"
-                                target="_blank"
-                                rel="noopener noreferrer"
+                            <Link
+                                to="/carte"
                                 className="btn-carte-view"
                                 title="Ouvrir le menu en plein écran"
                             >
@@ -113,8 +110,8 @@ export default function Home() {
                                     <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
                                     <circle cx="12" cy="12" r="3" />
                                 </svg>
-                                <span>Consulter en Plein Écran</span>
-                            </a>
+                                <span>Voir la carte</span>
+                            </Link>
                         </div>
                     </div>
 
@@ -144,10 +141,10 @@ export default function Home() {
                                 <div className="carte-display-card__dots">
                                     <span></span><span></span><span></span>
                                 </div>
-                                <span className="carte-display-card__filename">Carte-Blossom-Coffee.pdf</span>
+                                <span className="carte-display-card__filename">Carte-Blossom-Coffee</span>
                                 <a
-                                    href="/carte.pdf"
-                                    download="Carte-Blossom-Coffee.pdf"
+                                    href="/carte-blossom.jpeg"
+                                    download="Carte-Blossom-Coffee.jpeg"
                                     className="carte-display-card__quick-dl"
                                     title="Télécharger directement la carte PDF"
                                 >
@@ -156,37 +153,31 @@ export default function Home() {
                                         <polyline points="7 10 12 15 17 10" />
                                         <line x1="12" y1="15" x2="12" y2="3" />
                                     </svg>
-                                    <span>Télécharger le PDF</span>
+                                    <span>Télécharger</span>
                                 </a>
                             </div>
 
-                            <a
-                                href="/carte.pdf"
-                                target="_blank"
-                                rel="noopener noreferrer"
+                            <Link
+                                to="/carte"
                                 className="carte-display-card__link"
                                 title="Cliquer pour afficher la carte en taille réelle"
                             >
-                                <img src={imageCarte} alt="Carte du Brunch Blossom Coffee à Toulouse" />
+                                <img src="/carte-blossom.jpeg" alt="Carte du Brunch Blossom Coffee à Toulouse" />
                                 <div className="carte-display-card__hover-overlay">
                                     <div className="carte-display-card__hover-btn">
                                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                                             <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
                                         </svg>
-                                        <span>Agrandir / Ouvrir le PDF</span>
+                                        <span>Voir la carte</span>
                                     </div>
                                 </div>
-                            </a>
+                            </Link>
 
                             <div className="carte-display-card__bottom-bar">
                                 <p>Disponible au café • 11 Rue des Trois Renards, 31000 Toulouse</p>
-                                <a
-                                    href="/carte.pdf"
-                                    download="Carte-Blossom-Coffee.pdf"
-                                    className="carte-bottom-download-link"
-                                >
-                                    Télécharger le PDF (154 Ko) →
-                                </a>
+                                <Link to="/carte" className="carte-bottom-download-link">
+                                    Voir la carte complète →
+                                </Link>
                             </div>
                         </div>
                     </div>

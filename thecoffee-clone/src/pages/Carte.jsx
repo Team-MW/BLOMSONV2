@@ -157,8 +157,7 @@ export default function Carte() {
                     <footer className="mc-foot">
                         <p>Service en continu · prix nets TTC en euros · service compris</p>
                         <p>Liste des allergènes disponible sur demande</p>
-                        <p><span className="mc-item__spicy">🌶</span> = épicé</p>
-                        <a href="/carte.pdf" download="Carte-Blossom-Coffee.pdf" className="mc-foot__pdf">Télécharger la carte en PDF</a>
+                        <a href="/carte-blossom.jpeg" download="Carte-Blossom-Coffee.jpeg" className="mc-foot__pdf">Télécharger la carte</a>
                     </footer>
                 </div>
             </main>
