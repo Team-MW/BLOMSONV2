@@ -1,7 +1,10 @@
 {
-  "redirects": [
-    { "source": "/carte", "destination": "/carte.pdf", "permanent": false },
-    { "source": "/menu", "destination": "/carte.pdf", "permanent": false }
-  ],
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+  "rewrites": [
+    { "source": "/carte", "destination": "/api/ouvrir-carte" },
+    { "source": "/menu", "destination": "/api/ouvrir-carte" },
+    { "source": "/carte.pdf", "destination": "/api/ouvrir-carte" },
+    { "source": "/admin", "destination": "/admin/index.html" },
+    { "source": "/admin/(.*)", "destination": "/admin/index.html" },
+    { "source": "/((?!api/).*)", "destination": "/index.html" }
+  ]
 }

@@ -1588,3 +1588,36 @@
         padding: 20px;
     }
 }
+
+/* Carte chargée depuis l'espace admin : emplacement pendant le chargement, ou carte PDF sans aperçu */
+.carte-display-card__placeholder {
+    aspect-ratio: 2000 / 1407;
+    background: linear-gradient(110deg, var(--cream) 30%, var(--off-white) 50%, var(--cream) 70%);
+    background-size: 200% 100%;
+    animation: carte-placeholder 1.4s ease-in-out infinite;
+}
+
+@keyframes carte-placeholder {
+    to {
+        background-position: -200% 0;
+    }
+}
+
+.carte-display-card__no-preview {
+    min-height: 320px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 24px;
+    background: var(--cream);
+    color: var(--dark-gray);
+    font-size: 14px;
+}
+
+.carte-display-card__no-preview-title {
+    font-family: var(--font-display);
+    font-size: clamp(28px, 4vw, 44px);
+    color: var(--black);
+}

@@ -5,6 +5,7 @@ import './Home.css'
 import PhotoGallery from '../components/PhotoGallery'
 import InstagramReels from '../components/InstagramReels'
 import cafeEngagementImg from '../assets/cafe_engagement.jpeg'
+import { CARTE_URL, useCarte } from '../lib/carte'
 
 // Slide indicators component
 
@@ -30,6 +31,8 @@ export default function Home() {
     const [globalRef, globalInView] = useInView(0.05)
     const [carteRef, carteInView] = useInView(0.2)
     const [galleryRef, galleryInView] = useInView(0.2)
+    // Carte mise en ligne depuis l'espace admin (ou carte intégrée au site)
+    const carte = useCarte()
 
     return (
         <>
@@ -87,7 +90,7 @@ export default function Home() {
 
                         <div className="carte-actions">
                             <a
-                                href="/carte.pdf"
+                                href={CARTE_URL}
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="btn-carte-download"
@@ -128,20 +131,31 @@ export default function Home() {
                                 <div className="carte-display-card__dots">
                                     <span></span><span></span><span></span>
                                 </div>
-                                <span className="carte-display-card__filename">Carte-Blossom.pdf</span>
-                                <a href="/carte.pdf" target="_blank" rel="noopener noreferrer" className="carte-display-card__quick-dl" title="Voir la carte">
+                                <span className="carte-display-card__filename">
+                                    {carte?.kind === 'image' ? 'Carte-Blossom.jpg' : 'Carte-Blossom.pdf'}
+                                </span>
+                                <a href={CARTE_URL} target="_blank" rel="noopener noreferrer" className="carte-display-card__quick-dl" title="Voir la carte">
                                     <span>Voir la carte →</span>
                                 </a>
                             </div>
 
                             <a
-                                href="/carte.pdf"
+                                href={CARTE_URL}
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="carte-display-card__link"
                                 title="Cliquer pour afficher la carte en taille réelle"
                             >
-                                <img src="/carte-blossom.jpeg" alt="Carte du Brunch Blossom Coffee à Toulouse" />
+                                {carte === undefined && <div className="carte-display-card__placeholder" aria-hidden="true" />}
+                                {carte?.previewUrl && (
+                                    <img src={carte.previewUrl} alt="Carte du Brunch Blossom Coffee à Toulouse" />
+                                )}
+                                {carte && !carte.previewUrl && (
+                                    <div className="carte-display-card__no-preview">
+                                        <span className="carte-display-card__no-preview-title">La Carte Blossom</span>
+                                        <span>Cliquer pour ouvrir la carte complète</span>
+                                    </div>
+                                )}
                                 <div className="carte-display-card__hover-overlay">
                                     <div className="carte-display-card__hover-btn">
                                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
@@ -154,7 +168,7 @@ export default function Home() {
 
                             <div className="carte-display-card__bottom-bar">
                                 <p>Disponible au café • 11 Rue des Trois Renards, 31000 Toulouse</p>
-                                <a href="/carte.pdf" target="_blank" rel="noopener noreferrer" className="carte-bottom-download-link">
+                                <a href={CARTE_URL} target="_blank" rel="noopener noreferrer" className="carte-bottom-download-link">
                                     Voir la carte complète →
                                 </a>
                             </div>

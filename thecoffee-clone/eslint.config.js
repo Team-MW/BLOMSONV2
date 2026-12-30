@@ -35,4 +35,14 @@ export default [
       ],
     },
   },
+  // Fonctions Vercel (/api) et config Vite : code Node
+  {
+    files: ['api/**/*.js', 'vite.config.js'],
+    languageOptions: { globals: globals.node },
+  },
+  // Espace admin : composants internes, sans PropTypes
+  {
+    files: ['src/admin/**/*.jsx'],
+    rules: { 'react/prop-types': 'off' },
+  },
 ]
